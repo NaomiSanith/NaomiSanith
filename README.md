@@ -151,26 +151,21 @@
 
 <hr/>
 
-<!-- GITHUB STATS -->
+<!-- BEYOND GITHUB -->
 
-<h3><strong><font color="#C98269">𝒢𝒾𝓉𝐻𝓊𝒷 𝒮𝓉𝒶𝓉𝓈</font></strong></h3>
+<h3><strong><font color="#C98269">𝐵𝑒𝓎𝑜𝓃𝒹 𝒢𝒾𝓉𝐻𝓊𝒷</font></strong></h3>
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&theme=transparent"
-    width="100%"
-    alt="GitHub statistics"
-  />
+<a href="www.linkedin.com/in/naomi-sanith-6aa320355"><img src="assets/sign-linkedin.png" width="209" align="middle" alt="Find me on LinkedIn"></a><br>
+<a href="./documents/resume.pdf"><img src="assets/sign-resume.png" width="209" align="middle" alt="Read my resume"></a><br>
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=naomisanith@gmail.com">
+<img src="assets/sign-email.png" width="208" align="middle" alt="Send me an email" />
 </p>
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&theme=transparent"
-    width="100%"
-    alt="Most used programming languages"
-  />
+  <sub>Click any to find out more about me :)</sub>
 </p>
-
+  
 </td>
 </tr>
 </table>
