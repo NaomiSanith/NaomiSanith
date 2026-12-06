@@ -1,4 +1,3 @@
-
 <!-- ========================================= -->
 <!--              PROFILE HEADER               -->
 <!-- ========================================= -->
@@ -44,27 +43,24 @@
 
 <h3><strong><font color="#C98269">𝐹𝑒𝒶𝓉𝓊𝓇𝑒𝒹 𝒫𝓇𝑜𝒿𝑒𝒸𝓉𝓈</font></strong></h3>
 
-<!--
-PROJECT CARD TEMPLATE
+<p>
+  <a href="https://github.com/Arjanroxx/Microsoft-MatchLens">
+    <img
+      src="assets/matchlens-card.svg"
+      width="100%"
+      alt="MatchLens — football simulation and replay. I built the Python prototype that checks match summaries against team stats, with 16 unit tests. Tech stack: Python, JavaScript, HTML/CSS, SQLite. View repo."
+    />
+  </a>
+</p>
 
-<tr>
-  <td width="34%">
-    <a href="REPOSITORY_URL">
-      <img src="assets/projects/PROJECT_IMAGE.png" width="100%" alt="Project preview"/>
-    </a>
-  </td>
-  <td width="66%">
-    <a href="REPOSITORY_URL"><b>PROJECT NAME ↗</b></a>
-    <br/>
-    Short project description.
-    <br/><br/>
-    <sub>TECH 1 · TECH 2 · TECH 3</sub>
-  </td>
-</tr>
--->
-
-<p align="center">
-  <sub>Selected projects will find their place here soon.</sub>
+<p>
+  <a href="https://github.com/Arjanroxx/Flick-i_Taka_Techies">
+    <img
+      src="assets/flick-i-taka-card.svg"
+      width="100%"
+      alt="Flick-i Taka Techies — football possession analysis using player and ball tracking data. I added Viterbi decoding and built a synthetic benchmark for possession changes. Tech stack: Python, NumPy, pandas, SciPy, PyArrow. View repo."
+    />
+  </a>
 </p>
 
 <hr/>
@@ -74,11 +70,14 @@ PROJECT CARD TEMPLATE
 <h3><strong><font color="#C98269">𝒞𝑜𝓃𝓉𝓇𝒾𝒷𝓊𝓉𝒾𝑜𝓃 𝒜𝒸𝓉𝒾𝓋𝒾𝓉𝓎</font></strong></h3>
 
 <p align="center">
-  <img
-    src="assets/contributions.png"
-    width="100%"
-    alt="2026 GitHub contribution calendar"
-  />
+  <picture>
+    <source srcset="assets/contributions.png 8x" />
+    <img
+      src="assets/contributions.png"
+      width="100%"
+      alt="2026 GitHub contribution calendar"
+    />
+  </picture>
 </p>
 <img src="assets/dog.png" width="150" align="left" alt="Pixel-art dog" />
 </td>
@@ -100,7 +99,7 @@ PROJECT CARD TEMPLATE
 <p><b>Frontend</b></p>
 <p>
   <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-20232A?style=flat&logo=next.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/Next.js-20232A?style=flat&logo=next.js&logoColor=FFFFFF" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" />
 </p>
 
