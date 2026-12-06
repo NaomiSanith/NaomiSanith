@@ -19,7 +19,7 @@
 
 <h3><strong><font color="#C98269">𝒜𝒷𝑜𝓊𝓉 𝑀𝑒</font></strong></h3>
 
-<img src="assets/flower.png" width="120" align="right" alt="Pixel-art plant" />
+<img src="assets/flower.png" width="135" align="right" alt="Pixel-art plant" />
 
 <p>
   I'm a Computer Science student pursuing an Honors specialization in AI &amp; ML.
@@ -146,7 +146,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/backpack.png" width="105" alt="Pixel-art adventurer backpack"/>
+  <img src="assets/backpack.png" width="135" alt="Pixel-art adventurer backpack"/>
 </p>
 
 <hr/>
