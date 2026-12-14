@@ -156,7 +156,7 @@
 <h3><strong><font color="#C98269">𝐵𝑒𝓎𝑜𝓃𝒹 𝒢𝒾𝓉𝐻𝓊𝒷</font></strong></h3>
 
 <p align="center">
-<a href="www.linkedin.com/in/naomi-sanith-6aa320355"><img src="assets/sign-linkedin.png" width="209" align="middle" alt="Find me on LinkedIn"></a><br>
+<a href="https://www.linkedin.com/in/naomi-sanith-6aa320355"><img src="assets/sign-linkedin.png" width="209" align="middle" alt="Find me on LinkedIn"></a><br>
 <a href="./documents/resume.pdf"><img src="assets/sign-resume.png" width="209" align="middle" alt="Read my resume"></a><br>
 <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=naomisanith@gmail.com">
 <img src="assets/sign-email.png" width="208" align="middle" alt="Send me an email" />
